@@ -1,0 +1,119 @@
+{
+  "name": "Ronan-25",
+  "isFTC": false,
+  "disableSimplification": false,
+  "rotations": [],
+  "position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cameras": [],
+  "components": [
+    {
+      "zeroedRotations": [
+        {
+          "axis": "x",
+          "degrees": 179.999847961
+        },
+        {
+          "axis": "y",
+          "degrees": -0.000152039
+        },
+        {
+          "axis": "z",
+          "degrees": 89.99994158
+        }
+      ],
+      "zeroedPosition": [
+        -0.033841483,
+        0.347788696,
+        0.246761923
+      ]
+    },
+    {
+      "zeroedRotations": [
+        {
+          "axis": "x",
+          "degrees": -0.000152039
+        },
+        {
+          "axis": "y",
+          "degrees": 0.0
+        },
+        {
+          "axis": "z",
+          "degrees": -89.99994158
+        }
+      ],
+      "zeroedPosition": [
+        -0.002159355,
+        0.080800197,
+        -0.094361
+      ]
+    },
+    {
+      "zeroedRotations": [
+        {
+          "axis": "x",
+          "degrees": -0.000152039
+        },
+        {
+          "axis": "y",
+          "degrees": 0.0
+        },
+        {
+          "axis": "z",
+          "degrees": -89.99994158
+        }
+      ],
+      "zeroedPosition": [
+        -0.002159355,
+        0.080800197,
+        -0.119761
+      ]
+    },
+    {
+      "zeroedRotations": [
+        {
+          "axis": "x",
+          "degrees": -0.000343539
+        },
+        {
+          "axis": "y",
+          "degrees": -34.728328337
+        },
+        {
+          "axis": "z",
+          "degrees": 0.000401959
+        }
+      ],
+      "zeroedPosition": [
+        0.003240516,
+        -0.099085161,
+        -0.378354047
+      ]
+    },
+    {
+      "zeroedRotations": [
+        {
+          "axis": "x",
+          "degrees": -179.805433704
+        },
+        {
+          "axis": "y",
+          "degrees": -32.080330219
+        },
+        {
+          "axis": "z",
+          "degrees": -90.103691554
+        }
+      ],
+      "zeroedPosition": [
+        -0.00075426,
+        0.390062496,
+        0.511126317
+      ]
+    }
+  ]
+}
